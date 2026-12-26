@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaurav Wankar, Engineering Lead</title>
+<meta name="description" content="Engineering Lead with 10+ years in Java, Spring Boot, AWS and workflow orchestration across banking, fintech, healthcare and data platforms.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gaurav Wankar, Engineering Lead">
+<meta property="og:description" content="Case studies in workflow orchestration, cloud architecture, banking identity and payments.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b5c8f'/%3E%3Cpath d='M5 16h7m0-8v16m0-16h8m-8 16h8m0-16v16m0-8h7' stroke='%23fff' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap">
+
+<script>
+/* ============================================================
+   EDIT YOUR CONTENT HERE. Nothing below this block needs changing.
+   Keep the quotes and commas. Leave a value as "" to hide it.
+   ============================================================ */
+const ME = {
+  colour: "emerald",      // "emerald", "midnight", "graphite" or "plum"
+  previewColours: false,  // true shows the colour preview bar again
+  phone: "+91 96656 43156",  // leave as "" to hide it
+  email: "gwankar5@gmail.com",
+  location: "India",
+  linkedin: "https://www.linkedin.com/in/gaurav-wankar-78158710b/",
+  github: "",         // optional: "https://github.com/your-name"
+  resumeFile: "Gaurav_Wankar_Resume.pdf",  // upload this file beside index.html
+  photo: "",          // "photo.jpg" after you upload a square photo beside this file
+  showRxContinuum: false   // true shows your personal project
+};
+
+// The illustration at the top of the page, from the top layer down
+const LAYERS = [
+  ["Interfaces","React and Strapi","Front end and authoring for a content management platform, plus React forms for healthcare products."],
+  ["APIs and identity","Kong, OAuth2, SSO and SCIM","Secure API access, single sign-on and role-based provisioning for enterprise banking."],
+  ["Services","Java and Spring Boot","Microservices for banking, healthcare, payments and data products."],
+  ["Orchestration","Temporal, Camunda and SQS","Long-running workflows that coordinate services, retry failures and resume from saved progress."],
+  ["Data","PostgreSQL, ClickHouse, MongoDB and Neo4j","Relational, analytics, document and graph storage, with Parquet and Avro pipelines."],
+  ["Cloud","AWS and Kubernetes","EKS, Helm, Lambda and CI/CD for repeatable, scalable deployments."]
+];
+
+const FACTS = [
+  ["10+ years", "building enterprise software"],
+  ["6 microservices", "orchestrated with Temporal"],
+  ["6 payment gateways", "integrated for one fintech product"]
+];
+
+const JOBS = [
+  { id:"crowdera", from:2016.33, to:2021.5, dates:"May 2016 to Jul 2021", company:"Crowdera Ventures", short:"Crowdera", role:"Software Engineer, then Team Lead",
+    points:["Integrated six payment gateways into a crowdfunding SaaS platform.","Delivered a white-label fundraising platform for a global NGO.","Grew into team lead, handling task allocation, mentoring and client demos."] },
+  { id:"citius", from:2021.5, to:2024.83, dates:"Jul 2021 to Nov 2024", company:"CitiusTech Healthcare Technology", short:"CitiusTech", role:"Technical Lead",
+    points:["Built Spring Boot APIs over MongoDB and Neo4j for a healthcare metadata platform.","Created BPMN workflows in Camunda for medical regulatory teams.","Automated file processing with TypeScript Lambda functions and S3.","Migrated servers to Kubernetes and supported production."] },
+  { id:"ness", from:2024.83, to:null, dates:"Nov 2024 to now", company:"Ness Digital Engineering", short:"Ness", role:"Engineering Lead",
+    points:["Orchestrate data pipelines across six microservices with Temporal.","Lead delivery of a content platform on Strapi, Spring Boot and React.","Modernised banking services and added SSO and SCIM provisioning."] }
+];
+
+const EDUCATION = [
+  ["Bachelor of Engineering (BE)","Electronics and Telecommunication Engineering, India"],
+  ["Diploma","Industrial Electronics Engineering, Maharashtra State Board of Technical Education, India"]
+];
+const AWARDS = [["Spot Award","Received twice"],["Team Award","Received twice"],["Client Appreciation Award",""]];
+
+// Each skill lists where it was used: [job id, what for]
+const SKILLS = {
+  "Java":[["ness","Java 17 and 21 services for banking and data platforms"],["citius","Backend APIs for healthcare products"],["crowdera","Crowdfunding and payment services"]],
+  "Spring Boot":[["ness","Spring Boot 3 microservices"],["citius","Healthcare workflow and data APIs"]],
+  "Temporal":[["ness","Durable workflows, parallel tasks, retries and rolling deployments"]],
+  "Camunda":[["citius","BPMN workflows for a healthcare SaaS product"]],
+  "Spring WebFlux":[["ness","A reactive data-product service with R2DBC"]],
+  "AWS":[["ness","SQS, EKS and S3 for data pipelines"],["citius","Lambda and S3 for serverless file processing"],["crowdera","Cloud services for the SaaS platform"]],
+  "Kubernetes":[["ness","EKS, Helm and Kong ingress"],["citius","Migrated existing servers to Kubernetes"]],
+  "OAuth2 and SSO":[["ness","SSO, SCIM and JWT with Microsoft Entra ID"]],
+  "PostgreSQL":[["ness","Relational storage for enterprise services"]],
+  "MongoDB and Neo4j":[["citius","Document and graph models for healthcare data"]],
+  "ClickHouse":[["ness","Analytics storage for the data platform"]],
+  "React":[["ness","Front end for the content platform"],["citius","Forms and interface components"]],
+  "TypeScript":[["citius","AWS Lambda functions"]],
+  "Selenium":[["citius","Automated UI and API tests"]],
+  "Payments":[["crowdera","Stripe, PayPal, Razorpay, PayU, WePay and Citrus"]],
+  "Team leadership":[["ness","Planning, estimation, technical review and delivery"],["crowdera","Task allocation, mentoring and client demos"]]
+};
+/* ===================== END OF CONTENT ======================= */
+</script>
+
+<style>
+:root{--panel:#fff;--onblue:#fff;--ok:#14807a;--done:#dcefec;--warn:#b0650a;--warnbg:#fdf1dc}
+:root,:root[data-colour=emerald]{--hue:#0f3b33;--h1:#0b2e28;--h2:#17594b;--bg:#fafbf9;--tint:#edf3ef;--ink:#13261f;--soft:#4d6259;--rule:#cfdbd3;--blue:#17604f;--teal:#946410;--run:#cfe4da;--hacc:#e8c072;--p1:#d9eee4;--p2:#2a8069;--foot:#0b2822}
+:root[data-colour=graphite]{--hue:#2a2e35;--h1:#20242a;--h2:#454c57;--bg:#f7f8f9;--tint:#e9ecef;--ink:#1f242b;--soft:#565e69;--rule:#d0d5db;--blue:#ab3f28;--teal:#2c6a78;--run:#f3d9d1;--hacc:#f59a7d;--p1:#e6e9ed;--p2:#7b8694;--foot:#1c2026}
+:root[data-colour=plum]{--hue:#3a2350;--h1:#2b193e;--h2:#5d3879;--bg:#fcfafd;--tint:#f2ecf6;--ink:#271a35;--soft:#62556e;--rule:#dbd0e4;--blue:#6b3f92;--teal:#a93566;--run:#e4d6f0;--hacc:#f4b0c8;--p1:#eee2f7;--p2:#8d66b8;--foot:#27173a}
+:root[data-theme=dark]{--bg:color-mix(in srgb,var(--hue) 35%,#0b0e12);--tint:color-mix(in srgb,var(--hue) 55%,#0d1116);--panel:color-mix(in srgb,var(--hue) 60%,#1a2028);--ink:#eef1f4;--soft:#b3bcc6;--rule:color-mix(in srgb,var(--hacc) 14%,#3a434e);--blue:var(--hacc);--onblue:#15181c;--teal:#6cc5b8;--ok:#6cc5b8;--done:#1d4a45;--run:color-mix(in srgb,var(--hacc) 26%,#20262e);--warn:#f2a05c;--warnbg:#4d311c;--foot:#090c10}
+:root[data-colour=midnight],:root[data-colour=midnight][data-theme]{--h1:#0d121a;--h2:#24344d;--bg:#11161f;--tint:#18202c;--panel:#1e2836;--ink:#edf0f4;--soft:#aab4c2;--rule:#333f50;--blue:#dcb76f;--onblue:#17130a;--teal:#6cc5b8;--ok:#6cc5b8;--done:#1f4643;--run:#4a4231;--warn:#f2a05c;--warnbg:#4d311c;--hacc:#dcb76f;--p1:#d3dce8;--p2:#4a6080;--foot:#0a0e14}
+.dk{--ink:#fff;--soft:#d5dde0;--rule:#ffffff3d;--blue:var(--hacc);--onblue:#15181c;--teal:var(--hacc);--run:#ffffff1f;color:var(--ink)}
+header.dk{background:radial-gradient(90% 120% at 78% 30%,var(--h2),transparent 75%),var(--h1)}
+.top.dk{background:var(--h1)}
+.dk .btn.main:hover{background:#fff;border-color:#fff;color:#15181c}
+.pick{position:fixed;inset:auto 0 0;z-index:8;background:#15181c;color:#fff;padding:.6rem 1rem .8rem;box-shadow:0 -4px 20px #0005}
+.pick p{font-size:.95rem;text-align:center;margin-bottom:.45rem}
+.pick div{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;max-width:560px;margin:auto}
+.pick button{min-height:48px;border:2px solid #ffffff40;border-radius:7px;color:#fff;font-size:.95rem;padding:.2rem}
+.pick button[aria-pressed=true]{border-color:#fff;font-weight:600}
+body.picking{padding-bottom:6.5rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Archivo,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+h1,h2,h3{line-height:1.15;letter-spacing:-.018em;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5vw,3.9rem)}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+h3{font-size:clamp(1.3rem,2.2vw,1.6rem)}
+a{color:var(--blue);text-underline-offset:.2em}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:clamp(1.1rem,4vw,2.5rem)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.6rem;z-index:9}
+.setup{background:var(--warnbg);padding:.6rem 0;font-size:.95rem}
+
+.top{border-bottom:1px solid var(--rule);z-index:5}
+.bar{display:flex;flex-wrap:wrap;align-items:center;column-gap:1.6rem;padding-block:.6rem}
+.bar strong{margin-right:auto}
+.bar a{color:var(--ink);text-decoration:none;padding:.6rem 0}.bar a:hover{color:var(--blue);text-decoration:underline}
+.bar button{background:none;border:1px solid var(--rule);border-radius:6px;padding:.4rem .8rem;min-height:44px}
+.bar button:hover{border-color:var(--blue)}
+[data-colour=midnight] #theme{display:none}
+
+.hgrid{display:grid;gap:2.5rem;padding-block:clamp(2rem,5vw,4.5rem)}
+.hgrid>*{min-width:0}
+.photo{width:104px;height:104px;border-radius:50%;object-fit:cover;display:block;margin-bottom:1.3rem}
+.role{font-size:clamp(1.2rem,2.2vw,1.5rem);font-weight:500;color:var(--blue);margin-top:.7rem;line-height:1.35}
+.lead{margin-top:1.1rem;color:var(--soft);max-width:52ch;font-size:1.125rem}
+.acts{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.2rem;border:1.5px solid var(--blue);border-radius:6px;background:none;color:var(--blue);text-decoration:none;font-weight:600;transition:background .15s}
+.btn:hover{background:var(--run)}
+.btn.main{background:var(--blue);color:var(--onblue)}.btn.main:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn:disabled{opacity:.45;cursor:default;background:none}
+.stack{width:100%;max-width:520px;height:auto;display:block;margin-inline:auto;overflow:visible}
+.ly{cursor:pointer;outline:none}
+.ly .pl{transition:transform .25s}.ly polygon{transition:fill .2s}
+.ly text{fill:var(--soft);font-size:19.5px;dominant-baseline:central}
+.ly line{stroke:var(--rule);stroke-width:1.5}
+.ly:hover text{fill:var(--ink)}
+.ly.on .pl{transform:translateY(-7px)}
+.ly.on text{fill:var(--ink);font-weight:600}.ly.on line{stroke:var(--teal);stroke-width:2.5}
+.ly:focus-visible text{text-decoration:underline;fill:var(--ink)}
+.hint{max-width:520px;margin:.6rem auto 0;color:var(--soft);font-size:.95rem}
+.lyd{border-left:4px solid var(--teal);padding:.1rem 0 .1rem 1rem;margin:.9rem auto 0;max-width:520px;min-height:6.2rem}
+.lyd b{display:block}.lyd span{color:var(--soft)}
+
+.band{background:var(--tint);border-block:1px solid var(--rule)}
+.facts{display:grid;padding-block:.8rem}
+.facts div{padding:.9rem 0;border-bottom:1px solid var(--rule)}
+.facts div:last-child{border-bottom:0}
+.facts b{display:block;font-weight:600;font-size:1.3rem;line-height:1.3;color:var(--blue)}
+.facts span{display:block;color:var(--soft)}
+
+section.s{padding-block:clamp(3rem,6vw,5rem)}
+section.alt{background:var(--tint);border-block:1px solid var(--rule)}
+.intro{color:var(--soft);max-width:62ch;margin-top:.7rem}
+.two{display:grid;gap:1.8rem;margin-top:2rem}.two>*{min-width:0}
+.panel{border:1px solid var(--rule);border-radius:10px;background:var(--panel);padding:clamp(1rem,3vw,1.8rem)}
+.case{border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:2.5rem}
+.case .two{margin-top:1.3rem}
+.case dl{display:grid;gap:.15rem 1rem;align-content:start}
+.case dt{font-weight:600}
+.case dd{color:var(--soft);margin-bottom:.9rem}.case dd:last-child{margin-bottom:0}
+.case .fig{order:-1}
+.fig{display:flex;flex-direction:column}
+.fig .mid{flex:1;display:flex;flex-direction:column;justify-content:center}
+.fig .cap{color:var(--soft);font-size:.95rem;margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--rule)}
+
+.feat dl{margin-top:1.3rem}
+.sim{display:grid;gap:1.5rem;margin-top:1.8rem;background:var(--tint)}
+.sim>*{min-width:0}
+.sim svg{display:block;width:100%;height:auto}
+.sim h4{margin:0;font-size:1.15rem;font-weight:600}
+.sim .ctl{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1rem}
+.sim .ctl .btn{padding:.5rem;line-height:1.2}
+.log{list-style:none;margin-top:1.1rem;min-height:11.5rem;font-size:1rem}
+.log li{padding:.5rem 0;border-top:1px solid var(--rule);color:var(--soft)}
+.log li:first-child{color:var(--ink);font-weight:500}
+.edge{fill:none;stroke:var(--rule);stroke-width:2}
+.edge.on{stroke:var(--blue);stroke-dasharray:7 6;animation:flow .7s linear infinite}
+.edge.done{stroke:var(--ok)}
+@keyframes flow{to{stroke-dashoffset:-13}}
+.node{cursor:default;outline:none}.node.running{cursor:pointer}
+.node .box{fill:var(--panel);stroke:var(--rule);stroke-width:1.5}
+.node .prog{fill:var(--run)}.node.done .prog{fill:var(--done)}.node.failed .prog{fill:var(--warnbg)}
+.node.running .box{stroke:var(--blue);stroke-width:2}
+.node.done .box{stroke:var(--ok);stroke-width:2}
+.node.failed .box{stroke:var(--warn);stroke-width:2.5;stroke-dasharray:7 5}
+.node.running:hover .box,.node:focus-visible .box{stroke-width:3.5}
+.node text{fill:var(--ink);pointer-events:none}
+.node .nm{font-size:17px;font-weight:600}.node .st{font-size:14px}
+
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-bottom:1.4rem;border:1.5px solid var(--blue);border-radius:7px;overflow:hidden}
+.seg button{border:0;background:none;padding:.4rem .5rem;min-height:48px;line-height:1.2}
+.seg button+button{border-left:1.5px solid var(--blue)}
+.seg button:hover{background:var(--run)}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--onblue);font-weight:600}
+.seg button:focus-visible{outline-offset:-5px}
+.lanes{position:relative;border-left:2px solid var(--soft);border-bottom:2px solid var(--soft);padding:.6rem 0}
+.lane{height:26px;margin:7px 0;position:relative}
+.lane i{position:absolute;top:0;bottom:0;background:var(--blue);border-radius:0 3px 3px 0;transition:left .6s,width .6s,background .6s;border-right:2px solid var(--panel)}
+.axis{display:flex;justify-content:space-between;font-size:.95rem;color:var(--soft);margin-top:.3rem}
+.big{line-height:1.25;font-weight:600;font-size:1.35rem;margin-top:.7rem}
+.stops{list-style:none;counter-reset:s}
+.stops li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:.9rem;padding-bottom:1.3rem;position:relative}
+.stops li:last-child{padding-bottom:0}
+.stops li::before{content:counter(s);width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;font-weight:600;background:var(--blue);color:var(--onblue);z-index:1}
+.stops li:not(:last-child)::after{content:"";position:absolute;left:1.15rem;top:2.4rem;bottom:0;border-left:2px solid var(--rule)}
+.stops b{display:block}.stops span{color:var(--soft)}
+.net{width:100%;height:auto;display:block}
+.net path{fill:none;stroke:var(--rule);stroke-width:2;transition:stroke .2s}
+.net path.on{stroke:var(--teal);stroke-width:4}
+.net rect{fill:var(--panel);stroke:var(--soft);stroke-width:1.3;rx:5px}
+.net .g{cursor:pointer;outline:none}.net .g:hover rect,.net .g:focus-visible rect{stroke:var(--teal);stroke-width:3}
+.net .g.on rect{fill:var(--teal);stroke:var(--teal)}.net .hub{fill:var(--blue);stroke:var(--blue)}
+.net text{fill:var(--ink);font-size:16px;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.net .g.on text,.net .hubt{fill:var(--onblue);font-weight:600}
+.tl{display:flex;margin-top:2rem;gap:4px}
+.tl button{border:0;border-radius:6px;background:var(--run);min-width:0;min-height:72px;padding:.5rem .7rem;text-align:left;font-weight:600;font-stretch:90%;overflow:hidden}
+.tl button:hover{filter:brightness(.96)}
+.tl button[aria-pressed=true]{background:var(--blue);color:var(--onblue)}
+.yrs{display:flex;justify-content:space-between;color:var(--soft);font-size:.95rem;margin-top:.35rem}
+.job{min-height:12rem;align-content:start}.job .intro{margin-top:.4rem}
+.extra{border-top:1px solid var(--rule);padding-top:2rem}.extra p{padding-block:.7rem;border-bottom:1px solid var(--rule)}.extra p:last-child{border:0}.extra span{display:block;color:var(--soft)}
+.job ul{padding-left:1.1rem}.job li{margin-bottom:.45rem}.job li::marker{color:var(--teal)}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.6rem,1fr));gap:.6rem;align-content:start}
+.chips button{border:1.5px solid var(--rule);border-radius:6px;background:var(--panel);min-height:48px;padding:.4rem .6rem;line-height:1.2}
+.chips button:hover{border-color:var(--blue)}
+.chips button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--onblue);font-weight:600}
+.used-in{min-height:15rem}
+.used-in h3{margin-bottom:1rem}.used-in p{padding-block:.8rem;border-top:1px solid var(--rule)}.used-in span{color:var(--soft)}
+footer{background:var(--foot);color:#fff;padding-block:clamp(2.5rem,6vw,4.5rem)}
+footer p{color:#cdd5d9;margin-top:.7rem}
+.block{border:1px solid color-mix(in srgb,#fff 26%,var(--foot));border-radius:10px;overflow:hidden;margin-top:1.8rem;display:grid;gap:1px;background:color-mix(in srgb,#fff 26%,var(--foot))}
+.block>*{padding:1rem 1.2rem;background:var(--foot);color:#fff;overflow-wrap:anywhere;min-height:60px;text-decoration:none}
+.block a:hover{background:color-mix(in srgb,#fff 10%,var(--foot))}
+.block small{display:block;font-size:.9rem;color:#bfc9ce}
+@media(max-width:719px){.bar strong{order:1}.bar button{order:2}.bar a{order:3}.bar::after{content:"";order:2;flex-basis:100%}.bar{justify-content:space-between;column-gap:.8rem}}
+@media(min-width:720px){.top{position:sticky;top:0}.facts{grid-template-columns:repeat(3,1fr);gap:3rem}.facts div{border:0}.case dl{grid-template-columns:5.5rem 1fr}.fig .mid{min-height:15rem}.block{grid-template-columns:1fr 1fr}.block>*:last-child:nth-child(odd){grid-column:1/-1}}
+@media(min-width:960px){.hgrid{grid-template-columns:1fr 1fr;gap:3rem;align-items:center}.two{grid-template-columns:1fr 1fr;gap:3rem}.case .fig{order:0}.feat dl{grid-template-columns:5.5rem 1fr 5.5rem 1fr;column-gap:1rem}.feat dl dt:nth-of-type(even){padding-left:1rem}.feat dl dt:nth-of-type(even)+dd{padding-left:1rem}.sim{grid-template-columns:1.75fr 1fr;gap:2.5rem;align-items:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to case studies</a>
+<div id="setup"></div>
+<div class="top dk"><nav class="bar wrap" aria-label="Main"><strong>Gaurav Wankar</strong><a href="#work">Work</a><a href="#career">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button id="theme" type="button">Dark mode</button></nav></div>
+<header class="dk">
+  <div class="wrap hgrid">
+    <div>
+      <div id="photo"></div>
+      <h1>Gaurav Wankar</h1>
+      <p class="role">Engineering Lead, Java and Cloud Platforms</p>
+      <p class="lead">I design and deliver distributed systems for banking, fintech, healthcare and data teams, from architecture and estimation through to production.</p>
+      <div class="acts" id="heroActs"><a class="btn main" href="#contact">Contact me</a><a class="btn" href="#work">View my work</a></div>
+    </div>
+    <div>
+      <svg class="stack" id="stack" viewBox="0 0 490 420" role="group" aria-label="Platform layers. Select one to see my experience."></svg>
+      <p class="hint">Select a layer to see my experience</p>
+      <p class="lyd" id="lyd" role="status"></p>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="band"><div class="wrap facts" id="facts"></div></div>
+
+<section class="s" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="intro">Four systems, the decisions behind them and the outcomes. Diagrams are interactive and simplified, with client details left out.</p>
+
+  <article class="case feat"><h3>Orchestrating long-running data pipelines</h3><dl>
+    <dt>Problem</dt><dd>Pipelines that run for hours and cross six services will meet failures. Starting again from zero wastes all the finished work.</dd>
+    <dt>Design</dt><dd>Temporal workflows coordinate the services. Parallel work is capped, long tasks report progress, and failures are classified in one place so only the right ones are retried.</dd>
+    <dt>Trade-off</dt><dd>Workflow code must stay compatible with runs already in progress, so changes ship behind version gates.</dd>
+    <dt>Result</dt><dd>A failed task resumes without restarting the whole pipeline, and new versions can roll out while work is running.</dd></dl>
+    <div class="sim panel"><svg id="sim" role="group" aria-label="Six services in a workflow. Select a running service to simulate a failure."></svg>
+    <div><h4>See how it recovers</h4><p class="intro">Run the workflow, then select any running service to simulate a failure.</p>
+    <div class="ctl"><button class="btn main" id="run" type="button">Run workflow</button><button class="btn" id="brk" type="button">Simulate a failure</button></div>
+    <ul class="log" id="status" role="status"></ul></div></div></article>
+
+  <article class="case"><h3>Redesigning a pipeline to save hours per run</h3><div class="two"><dl>
+    <dt>Problem</dt><dd>A data extraction service took four to five hours because databases waited behind one another.</dd>
+    <dt>Design</dt><dd>Give each database its own ordered queue on AWS SQS, and let KEDA scale workers on Kubernetes to match the backlog.</dd>
+    <dt>Trade-off</dt><dd>More queues to operate and monitor, in exchange for one slow database no longer holding up the rest.</dd>
+    <dt>Result</dt><dd>A design needing few code changes, projected to bring the run down to about 45 minutes.</dd></dl>
+    <div class="fig panel"><div class="seg" id="shSeg"><button type="button" aria-pressed="true">Before</button><button type="button" aria-pressed="false">After</button></div>
+    <div class="mid"><div class="lanes" id="sh"></div><div class="axis"><span>0</span><span>1h</span><span>2h</span><span>3h</span><span>4h</span><span>5h</span></div><p class="big" id="shBig"></p></div><p class="cap">Bars are illustrative. Each one is a database being processed.</p></div></div></article>
+
+  <article class="case"><h3>Single sign-on and provisioning for banking</h3><div class="two"><dl>
+    <dt>Problem</dt><dd>Enterprise banking users need one sign-in, with access that follows their role.</dd>
+    <dt>Design</dt><dd>Single sign-on through Microsoft Entra ID with OAuth2 and JWT, plus SCIM to provision users and roles automatically.</dd>
+    <dt>Trade-off</dt><dd>Services depend on the identity provider, so token checks and role mapping need careful handling.</dd>
+    <dt>Result</dt><dd>Sign-in and role-based provisioning run through one central directory.</dd></dl>
+    <div class="fig panel"><div class="seg" id="idSeg"></div><div class="mid"><ol class="stops" id="idSteps"></ol></div><p class="cap">A simplified view of how single sign-on and SCIM work together.</p></div></div></article>
+
+  <article class="case"><h3>Payment gateway integrations for fintech</h3><div class="two"><dl>
+    <dt>Problem</dt><dd>A crowdfunding platform and its white-label clients needed to accept payments through different providers.</dd>
+    <dt>Design</dt><dd>Backend payment workflows connecting the product to Stripe, PayPal, Razorpay, PayU, WePay and Citrus.</dd>
+    <dt>Trade-off</dt><dd>Every provider has its own API and payment flow, which means more integrations to test and maintain.</dd>
+    <dt>Result</dt><dd>Six gateways available to one SaaS product.</dd></dl>
+    <div class="fig panel"><svg class="net" id="pay" viewBox="0 0 460 340" role="group" aria-label="Choose a payment gateway"></svg><p class="cap" id="payCap" role="status"></p></div></div></article>
+
+  <div id="rx"></div>
+</div></section>
+
+<section class="s alt" id="career"><div class="wrap"><h2>Experience</h2><p class="intro">Block width reflects time in each company. Select one for details.</p>
+  <div class="tl" id="tl"></div><div class="yrs"><span>2016</span><span>Now</span></div><div class="job two" id="job" aria-live="polite"></div>
+  <div class="two extra"><div><h3>Education</h3><div id="edu"></div></div><div><h3>Awards</h3><div id="awd"></div></div></div></div></section>
+
+<section class="s" id="skills"><div class="wrap"><h2>Skills</h2><p class="intro">Select a skill to see where I applied it.</p>
+  <div class="two"><div class="chips" id="chips"></div><div class="used-in panel" id="used" aria-live="polite"></div></div></div></section>
+</main>
+
+<footer id="contact"><div class="wrap"><h2>Contact</h2><p>Reach me by email, phone or LinkedIn.</p><div class="block" id="block"></div></div></footer>
+
+<script>
+const $=i=>document.getElementById(i),NS="http://www.w3.org/2000/svg";
+const el=(n,a={},p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.append(e);return e};
+const press=(box,i)=>[...box.children].forEach((b,j)=>b.setAttribute("aria-pressed",i===j));
+const activate=(g,fn)=>{g.addEventListener("click",fn);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fn()}})};
+
+/* colour palette */
+(()=>{const N={emerald:["Emerald","#17594b"],midnight:["Midnight","#24344d"],graphite:["Graphite","#6b4038"],plum:["Plum","#5d3879"]},K=Object.keys(N);
+ const set=c=>{document.documentElement.dataset.colour=c;document.querySelectorAll(".pick button").forEach((b,i)=>b.setAttribute("aria-pressed",K[i]===c))};
+ if(ME.previewColours){document.body.classList.add("picking");const d=document.createElement("aside");d.className="pick";d.setAttribute("aria-label","Colour preview");
+  d.innerHTML="<p>Colour preview. Tap one to try it.</p><div>"+K.map(k=>`<button type="button" style="background:${N[k][1]}">${N[k][0]}</button>`).join("")+"</div>";document.body.append(d);
+  d.querySelectorAll("button").forEach((b,i)=>b.onclick=()=>set(K[i]))}
+ set(N[ME.colour]?ME.colour:"emerald")})();
+
+/* theme */
+(()=>{let t;try{t=localStorage.getItem("theme")}catch(e){}
+ t=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+ const set=v=>{t=v;document.documentElement.dataset.theme=v;$("theme").textContent=v==="dark"?"Light mode":"Dark mode"};set(t);
+ $("theme").onclick=()=>{set(t==="dark"?"light":"dark");try{localStorage.setItem("theme",t)}catch(e){}}})();
+
+/* contact, facts, setup note */
+(()=>{const miss=[["email","email"],["linkedin","LinkedIn"],["resumeFile","resume"]].filter(x=>!ME[x[0]]).map(x=>x[1]);
+ if(miss.length)$("setup").innerHTML=`<div class="setup"><div class="wrap">Setup note: add your ${miss.join(", ")} in the content block of index.html. This message disappears when all are filled in.</div></div>`;
+ if(ME.resumeFile)$("heroActs").insertAdjacentHTML("beforeend",`<a class="btn" href="${ME.resumeFile}" download>Download resume</a>`);
+ if(ME.photo)$("photo").innerHTML=`<img class="photo" src="${ME.photo}" alt="Gaurav Wankar">`;
+ const nice=u=>u.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"");
+ let h=`<div><small>Name</small>Gaurav Wankar</div><div><small>Role</small>Engineering Lead</div>`;
+ if(ME.email)h+=`<a href="mailto:${ME.email}"><small>Email</small>${ME.email}</a>`;
+ if(ME.phone)h+=`<a href="tel:${ME.phone.replace(/[^+\d]/g,"")}"><small>Phone</small>${ME.phone}</a>`;
+ if(ME.linkedin)h+=`<a href="${ME.linkedin}"><small>LinkedIn</small>${nice(ME.linkedin)}</a>`;
+ if(ME.github)h+=`<a href="${ME.github}"><small>GitHub</small>${nice(ME.github)}</a>`;
+ if(ME.location)h+=`<div><small>Location</small>${ME.location}</div>`;
+ if(ME.resumeFile)h+=`<a href="${ME.resumeFile}" download><small>Resume</small>Download resume</a>`;
+ $("block").innerHTML=h;
+ $("facts").innerHTML=FACTS.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("");
+ const rows=a=>a.map(x=>`<p><b>${x[0]}</b>${x[1]?`<span>${x[1]}</span>`:""}</p>`).join("");$("edu").innerHTML=rows(EDUCATION);$("awd").innerHTML=rows(AWARDS);
+ if(ME.showRxContinuum)$("rx").innerHTML=`<article class="case"><h3>RxContinuum, a personal project</h3><p class="intro">A digital prescription web app for doctors in India, with a demo-ready version that works on Android. A Spring Boot backend is in progress.</p></article>`})();
+
+/* workflow simulator */
+(()=>{const S=$("sim"),N=["Ingest","Extract","Enrich","Catalogue","Validate","Publish"],T=[2,4.6,6,3.8,5.2,2];
+ let n,wide,raf,last,fails,clock,on=false;const mq=matchMedia("(min-width:560px)");
+ const say=(t,c)=>{const b=$("status");if(c)b.innerHTML="";const l=document.createElement("li");l.textContent=t;b.prepend(l);while(b.children.length>4)b.lastChild.remove()};
+ const fresh=()=>N.map((name,i)=>({name,i,p:0,state:"idle",tries:0,wait:0}));
+ function draw(){wide=mq.matches;S.innerHTML="";S.setAttribute("viewBox",wide?"0 0 640 400":"0 0 340 400");
+  const w=wide?150:146,h=64,pos=wide?[[2,168],[245,2],[245,113],[245,224],[245,334],[488,168]]:[[97,2],[2,114],[192,114],[2,222],[192,222],[97,334]];
+  n.forEach((k,i)=>{if(i>0&&i<5){const[x,y]=pos[i],m=y+h/2;let a,b;
+   if(wide){a=`M152,200H198V${m}H${x}`;b=`M${x+w},${m}H442V200H488`}
+   else{const e=x<170?x+w:x;a=`M170,66V${m}H${e}`;b=`M${e},${m}H170V334`}
+   k.a=el("path",{d:a,class:"edge"},S);k.b=el("path",{d:b,class:"edge"},S)}});
+  n.forEach((k,i)=>{const[x,y]=pos[i],g=k.g=el("g",{class:"node",transform:`translate(${x},${y})`,tabindex:0,role:"button"},S);k.w=w;
+   el("rect",{class:"box",width:w,height:h,rx:6},g);k.pr=el("rect",{class:"prog",x:2,y:2,width:0,height:h-4,rx:4},g);
+   el("text",{class:"nm",x:12,y:27},g).textContent=k.name;k.st=el("text",{class:"st",x:12,y:48},g);activate(g,()=>fail(k))});paint()}
+ function paint(){n.forEach(k=>{k.g.setAttribute("class","node "+k.state);k.pr.setAttribute("width",(k.w-4)*k.p);
+   const s={idle:"Waiting",running:Math.floor(k.p*100)+"%",failed:`Retry ${k.tries} in ${Math.max(0,k.wait).toFixed(1)}s`,done:k.tries?"Done, recovered":"Done"}[k.state];
+   if(k.st.textContent!==s)k.st.textContent=s;
+   const l=k.name+", "+(k.state==="running"?"running. Select to simulate a failure":k.state);if(k.g.getAttribute("aria-label")!==l)k.g.setAttribute("aria-label",l);
+   if(k.a){k.a.setAttribute("class","edge "+(k.state==="running"&&k.p<.25?"on":k.state!=="idle"?"done":""));k.b.setAttribute("class","edge "+(k.state==="done"?(n[5].state==="running"?"on":"done"):""))}});
+  $("brk").disabled=!n.some(k=>k.state==="running");0}
+ function fail(k){if(k.state!=="running")return;k.tries++;fails++;k.p=Math.floor(k.p*5)/5;k.state="failed";k.wait=Math.min(4,1.2*2**(k.tries-1));
+  say(`${k.name} failed. Progress saved at ${Math.round(k.p*100)}%, other services unaffected.`);paint()}
+ function tick(t){const d=Math.min(.05,(t-last)/1000||0);last=t;clock+=d;
+  n.forEach(k=>{if(k.state==="running"){k.p+=d/T[k.i];if(k.p>=1){k.p=1;k.state="done"}}
+   else if(k.state==="failed"&&(k.wait-=d)<=0){k.state="running";say(`${k.name} resumed from ${Math.round(k.p*100)}%.`)}});
+  if(n[0].state==="done"&&n[1].state==="idle"){for(let i=1;i<5;i++)n[i].state="running";say("Four services running in parallel.")}
+  if(n[5].state==="idle"&&n.slice(1,5).every(k=>k.state==="done")){n[5].state="running";say("Parallel work complete. Publish started.")}
+  paint();
+  if(n[5].state==="done"){on=false;$("run").textContent="Run again";say(`Finished in ${clock.toFixed(1)} seconds. `+(fails?`${fails===1?"One failure":fails+" failures, all"} recovered without restarting the workflow.`:"No failures."));return}
+  raf=requestAnimationFrame(tick)}
+ function start(){cancelAnimationFrame(raf);n=fresh();draw();fails=0;clock=0;last=performance.now();n[0].state="running";on=true;$("run").textContent="Restart";say("Ingest started.",1);raf=requestAnimationFrame(tick)}
+ $("run").onclick=start;$("brk").onclick=()=>{const r=n.filter(k=>k.state==="running");if(r.length)fail(r[Math.floor(Math.random()*r.length)])};
+ mq.addEventListener("change",draw);n=fresh();draw();
+ say("Ready to run.",1)})();
+
+/* platform layers */
+(()=>{const S=$("stack"),C=i=>`color-mix(in srgb,var(--p1) ${100-i*20}%,var(--p2))`,g=[];
+ const pick=i=>{g.forEach((e,j)=>{const on=i===j;e.setAttribute("class","ly"+(on?" on":""));e.setAttribute("aria-pressed",on);const p=e.querySelectorAll("polygon");const c=on?"var(--hacc)":C(j);p[0].style.fill=`color-mix(in srgb,${c} 72%,#000)`;p[1].style.fill=c});
+  const l=LAYERS[i];$("lyd").innerHTML=`<b>${l[1]}</b><span>${l[2]}</span>`};
+ for(let i=LAYERS.length-1;i>=0;i--){const y=64+i*57,e=g[i]=el("g",{class:"ly",tabindex:0,role:"button","aria-label":LAYERS[i][0]},S),p=el("g",{class:"pl"},e);
+  el("polygon",{points:`10,${y} 150,${y+56} 290,${y} 290,${y+13} 150,${y+69} 10,${y+13}`},p);el("polygon",{points:`150,${y-56} 290,${y} 150,${y+56} 10,${y}`},p);
+  el("line",{x1:292,y1:y+6,x2:318,y2:y+6},e);el("text",{x:326,y:y+6},e).textContent=LAYERS[i][0];
+  el("rect",{x:292,y:y-21,width:188,height:54,fill:"transparent"},e);activate(e,()=>pick(i))}
+ [...g].forEach(()=>0);pick(3)})();
+
+/* lanes */
+const lanes=(box,rows)=>{while(box.children.length<rows.length){const l=document.createElement("div");l.className="lane";l.append(document.createElement("i"));box.append(l)}
+ rows.forEach((r,i)=>{const b=box.children[i].firstChild;b.style.left=r[0]+"%";b.style.width=r[1]+"%";b.style.background=r[2]||""})};
+const toggle=(seg,fn)=>{[...$(seg).children].forEach((b,i)=>b.onclick=()=>{press($(seg),i);fn(i)});fn(0)};
+toggle("shSeg",i=>{const d=[16,13,17,14,16,14];let x=0;lanes($("sh"),d.map(w=>{const r=i?[0,w*15/17]:[x,w];x+=w;return r}));$("shBig").textContent=i?"About 45 minutes, projected":"Four to five hours, one after another"});
+
+/* identity */
+(()=>{const F={"Joining":[["Added to the directory","An administrator assigns them a role in Entra ID."],["Provisioned with SCIM","The directory sends the new user and role to the application."],["Ready to work","Their account exists before the first sign-in."]],
+ "Signing in":[["Redirected to Entra ID","The application never handles the password."],["Token issued","A signed JWT says who they are and what role they hold."],["Request checked","Each service validates the token before it responds."]],
+ "Leaving":[["Disabled in the directory","One change, in one place."],["Update sent with SCIM","The application is told to deactivate the account."],["Access closed","They can no longer start a new session."]]};
+ const k=Object.keys(F);$("idSeg").innerHTML=k.map((x,i)=>`<button type="button" aria-pressed="${!i}">${x}</button>`).join("");
+ toggle("idSeg",i=>$("idSteps").innerHTML=F[k[i]].map(s=>`<li><div><b>${s[0]}</b><span>${s[1]}</span></div></li>`).join(""))})();
+
+/* payments */
+(()=>{const G=["Stripe","PayPal","Razorpay","PayU","WePay","Citrus"],S=$("pay"),it=[];
+ el("path",{d:"M110,170H165",class:"on"},S);
+ G.forEach((g,i)=>it.push({g,p:el("path",{d:`M275,170H305V${28+i*57}H335`},S)}));
+ const box=(x,y,w,t,c)=>{el("rect",{x,y,width:w,height:52,class:c||""},S);el("text",{x:x+w/2,y:y+26,class:c?"hubt":""},S).textContent=t};
+ box(2,144,108,"Donation");box(165,144,110,"Workflow","hub");
+ const pick=i=>{it.forEach((o,j)=>{o.p.setAttribute("class",i===j?"on":"");o.e.setAttribute("class","g"+(i===j?" on":""));o.e.setAttribute("aria-pressed",i===j)});S.insertBefore(it[i].p,S.querySelector("rect"));$("payCap").textContent=`This donation goes through ${G[i]}. Select another gateway to change the route.`};
+ it.forEach((o,i)=>{o.e=el("g",{class:"g",tabindex:0,role:"button","aria-label":o.g},S);el("rect",{x:335,y:5+i*57,width:122,height:46},o.e);el("text",{x:396,y:28+i*57},o.e).textContent=o.g;activate(o.e,()=>pick(i))});pick(0)})();
+
+/* career and skills */
+(()=>{const now=new Date(),end=now.getFullYear()+now.getMonth()/12,tl=$("tl");
+ JOBS.forEach((j,i)=>{const b=document.createElement("button");b.type="button";b.textContent=j.short;b.style.flex=`${(j.to||end)-j.from} 1 0`;b.onclick=()=>show(i);tl.append(b)});
+ const show=i=>{press(tl,i);const j=JOBS[i];$("job").innerHTML=`<div><h3>${j.role}</h3><p class="intro">${j.company}<br>${j.dates}</p></div><ul>${j.points.map(p=>`<li>${p}</li>`).join("")}</ul>`};show(JOBS.length-1);
+ const ks=Object.keys(SKILLS);ks.forEach((k,i)=>{const b=document.createElement("button");b.type="button";b.textContent=k;b.onclick=()=>pick(i);$("chips").append(b)});
+ const pick=i=>{press($("chips"),i);const u=SKILLS[ks[i]];$("used").innerHTML=`<h3>${ks[i]}</h3>`+u.map(x=>{const j=JOBS.find(q=>q.id===x[0]);return `<p><b>${j.company}</b><br><span>${x[1]}</span></p>`}).join("");
+};pick(ks.indexOf("Temporal")<0?0:ks.indexOf("Temporal"))})();
+</script>
+</body>
+</html>
